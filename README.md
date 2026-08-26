@@ -2,7 +2,7 @@
 
 Браузерный **team client** для [Cascade Intercom](https://github.com/AI-Guiders/cascade-ide) — read + compose human channel через reference transport.
 
-**License:** [MIT](LICENSE) · [Ethical use](https://github.com/AI-Guiders/licensing/blob/main/docs/ethical-use.md)
+**License:** [MIT](LICENSE) · [OSI text](https://opensource.org/license/MIT) · [declaration](https://github.com/AI-Guiders/licensing/blob/main/docs/ethical-use.md)
 
 | Артефакт | Канон (репозиторий cascade-ide) |
 |----------|----------------------------------|
